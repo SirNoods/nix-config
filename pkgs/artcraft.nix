@@ -38,8 +38,8 @@ in
 
   photocraft = mkArtcraftApp {
     pname = "photocraft";
-    version = "0.16.0";
-    hash = "sha256-/GcBOQkeZh6Uim3h/yIZpt0EIy5qyGFjSe4jinpJ1U4=";
+    version = "0.23.1";
+    hash = "sha256-BXR7PlJ+HgoMHeOZcDYc84yPyn6NPjYB7yCC+w5t0X8=";
   };
 
   soundcraft = mkArtcraftApp {
