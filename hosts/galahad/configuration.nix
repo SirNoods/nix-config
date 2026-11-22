@@ -26,7 +26,8 @@ in
     ../../modules/profiles/workstation.nix
     ../../modules/profiles/windows-apps.nix
     ../../modules/profiles/dev.nix
-    #../../modules/profiles/nixified-ai.nix
+    
+    ../../modules/profiles/invokeai.nix
 
     # Services
     ../../modules/services/netbird.nix
