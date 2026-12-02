@@ -20,6 +20,7 @@ in
     environment = {
       INVOKEAI_ROOT = "/invokeai";
       CONTAINER_UID = "1000";
+      HSA_OVERRIDE_GFX_VERSION = "10.3.0";
     };
 
     extraOptions = [

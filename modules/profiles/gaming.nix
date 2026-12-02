@@ -9,7 +9,7 @@
     prismlauncher
     heroic
     deadlock-mod-manager
-    r2modman
+    (callPackage ./r2modman.nix { })
     gamescope
     packwiz
   ];
